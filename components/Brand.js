@@ -3,7 +3,7 @@
 
 export function Monogram({ className = "h-10 w-auto" }) {
   return (
-    <svg viewBox="0 0 200 60" fill="none" className={className} aria-label="Kapadiya and Sons">
+    <svg viewBox="0 0 200 60" fill="none" className={className} aria-label="Kapadiya Tech Labs">
       <path
         d="M25 15L25 45M25 30L40 15M28 27L42 45"
         stroke="#C9A961" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
@@ -42,7 +42,7 @@ export function BrandMark({ strong = false, className = "" }) {
         className="eyebrow text-champagne"
         style={{ opacity: strong ? 1 : 0.6 }}
       >
-        Kapadiya &amp; Sons
+        Kapadiya Tech Labs
       </span>
       {strong && <span className="h-px w-10 bg-champagne/70" />}
     </div>

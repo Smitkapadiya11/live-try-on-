@@ -8,8 +8,8 @@ import "@fontsource/manrope/700.css";
 import "./globals.css";
 
 export const metadata = {
-  title: "Kapadiya & Sons — Live Try-On",
-  description: "Stand in front of your camera and watch our couture move with you, live. Kapadiya & Sons, Surat.",
+  title: "Kapadiya Tech Labs — Live Try-On",
+  description: "Stand in front of your camera and watch our couture move with you, live. Kapadiya Tech Labs, Surat.",
 };
 
 export const viewport = {

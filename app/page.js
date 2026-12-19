@@ -107,7 +107,7 @@ export default function Home() {
       </section>
 
       <footer className="border-t border-border-subtle px-5 py-8 text-center text-body-sm text-muted sm:px-8">
-        Kapadiya &amp; Sons · Surat · Live try-on is an AI preview — colours and fit may differ from the garment.
+        Kapadiya Tech Labs · Surat · Live try-on is an AI preview — colours and fit may differ from the garment.
       </footer>
     </main>
   );

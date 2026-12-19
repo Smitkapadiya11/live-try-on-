@@ -1,4 +1,4 @@
-# Kapadiya & Sons — Live Try-On
+# Kapadiya Tech Labs — Live Try-On
 
 A live, in-motion fitting room: the customer turns on their camera, lines up with an
 outline, taps a garment, and [Decart Lucy VTON](https://docs.platform.decart.ai) dresses them

@@ -514,9 +514,9 @@ export default function LiveStudio({ initialGarmentId }) {
     const pad = Math.round(c.width * 0.03);
     ctx.font = `600 ${Math.round(c.width * 0.022)}px Manrope, sans-serif`;
     ctx.fillStyle = "rgba(0,0,0,0.35)";
-    ctx.fillText("KAPADIYA & SONS · LIVE TRY-ON", pad + 1, c.height - pad + 1);
+    ctx.fillText("KAPADIYA TECH LABS · LIVE TRY-ON", pad + 1, c.height - pad + 1);
     ctx.fillStyle = "#E8D5A8";
-    ctx.fillText("KAPADIYA & SONS · LIVE TRY-ON", pad, c.height - pad);
+    ctx.fillText("KAPADIYA TECH LABS · LIVE TRY-ON", pad, c.height - pad);
     c.toBlob(
       (blob) => {
         if (!blob) return;
